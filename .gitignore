@@ -1,0 +1,30 @@
+# 비밀정보 (절대 올리지 않음)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credential*
+*token*.txt
+
+# OS · 편집기
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+.vscode/
+.idea/
+
+# 로그 · 임시
+*.log
+*.tmp
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
